@@ -39,7 +39,8 @@ quiet() { # run something, and only show what it printed if it failed
   "$@" > "$scratch/quiet.log" 2>&1 || { cat "$scratch/quiet.log"; return 1; }
 }
 landed() { # every answer landed, and the template's own config was not copied in
-  if grep -rn "____" "$1" --exclude-dir=node_modules; then echo "a placeholder was left in"; exit 1; fi
+  # .agents holds installed skills, one of which explains placeholders by name
+  if grep -rn "____" "$1" --exclude-dir=node_modules --exclude-dir=.agents; then echo "a placeholder was left in"; exit 1; fi
   [ ! -e "$1/.boilerplate.json" ] || { echo ".boilerplate.json was copied in"; exit 1; }
 }
 spots() { # the agreement's two signature blocks each mark a signature and a date
