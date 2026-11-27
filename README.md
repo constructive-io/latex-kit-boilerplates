@@ -60,8 +60,8 @@ npx latex-kit init my-documents --template project
 
 | Template | Makes | Start it with |
 | --- | --- | --- |
-| [`project`](./project) | One folder of documents: templates, data, records. Works on its own, or dropped into any pnpm workspace as one more package | `pgpm init --repo constructive-io/latex-kit-boilerplates --template project --moduleName <name>` |
-| [`workspace`](./workspace) | A pnpm workspace: the templates as a package others can install, a project that builds every one of them, bundles, and CI | `pgpm init workspace --repo constructive-io/latex-kit-boilerplates --template workspace --name <name>` |
+| [`project`](./project) | One folder of documents: templates, data, records, and a workflow that builds the PDFs and releases them on a tag. Works on its own, or dropped into any pnpm workspace as one more package | `pgpm init --repo constructive-io/latex-kit-boilerplates --template project --moduleName <name>` |
+| [`workspace`](./workspace) | A pnpm workspace: the templates as a package others can install, a project that builds every one of them, bundles, and a workflow that builds the PDFs and releases them on a tag | `pgpm init workspace --repo constructive-io/latex-kit-boilerplates --template workspace --name <name>` |
 | [`module`](./module) | One more template package inside a workspace | `pgpm init --repo constructive-io/latex-kit-boilerplates --template module --moduleName <name>` (run in `packages/`) |
 
 Which one:

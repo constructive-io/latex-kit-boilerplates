@@ -52,7 +52,7 @@ rm -rf "$made/harbour-documents"
 init "$made" project --template project --moduleName harbour-documents --fullName "Ada Marsh"
 p="$made/harbour-documents"
 landed "$p"
-for file in README.md AGENTS.md package.json latex-kit.config.ts latex-kit.lock .gitignore \
+for file in README.md AGENTS.md package.json latex-kit.config.ts latex-kit.lock .gitignore .github/workflows/documents.yml \
   templates/agreement/template.tex templates/agreement/schema.ts templates/letter/template.tex \
   documents/agreement-sample.yaml data/orgs/example-co.yaml; do
   [ -f "$p/$file" ] || { echo "missing: $file"; exit 1; }
@@ -70,7 +70,7 @@ init "$made" workspace workspace --template workspace --name harbour-papers --fu
   --email ada@example.test --repoName harbour-papers --username harbour --license MIT
 w="$made/harbour-papers"
 landed "$w"
-for file in README.md AGENTS.md package.json pnpm-workspace.yaml .github/workflows/ci.yml scripts/bundles.mjs \
+for file in README.md AGENTS.md package.json pnpm-workspace.yaml .github/workflows/documents.yml scripts/bundles.mjs \
   packages/templates/package.json packages/templates/templates/agreement/template.tex \
   packages/templates/bundles/welcome.json project/latex-kit.config.ts project/documents/agreement-sample.yaml; do
   [ -f "$w/$file" ] || { echo "missing: $file"; exit 1; }

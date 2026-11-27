@@ -48,6 +48,19 @@ A template is a real `.tex` file. latex-kit fills in a few macros and leaves eve
 
 `schema.ts` beside it says what the record must hold (zod). `pnpm check` compares every template, schema and record without running TeX.
 
+## Builds and releases
+
+`.github/workflows/documents.yml` runs on GitHub with nothing to set up:
+
+- **Every push and pull request:** checks the templates and records, builds every template as an empty form and every document as a draft, and keeps the PDFs as a download on the run (the `documents` artifact).
+- **Every tag like `v1.0.0`:** attaches the PDFs to a GitHub release: each empty form, and the finished copy of every document that has a `docId`.
+
+```sh
+git tag v1.0.0 && git push --tags
+```
+
+A document gets its `docId` the first time you run `pnpm final` yourself; commit the record afterwards. Until then it is left out of releases, because an ID minted on a build machine would be thrown away. Built PDFs are never committed.
+
 ## Get one signed
 
 A final build of the agreement also writes `agreement-sample.form.json`: the page and position of each signature and date line. Two ways to use it:
