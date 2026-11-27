@@ -82,13 +82,18 @@ Every name, address and amount in them is made up.
 
 ## Agent skills
 
-`project` and `workspace` come with three skills in `.agents/skills/`, so a coding agent opening the new folder knows how to work in it. They live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills):
+`project` and `workspace` come with seven skills in `.agents/skills/`, so a coding agent opening the new folder knows how to work in it. They live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills):
 
 | Skill | Use it to |
 | --- | --- |
-| `latex-kit` | Write templates, schemas and records; build, review and print blank forms |
+| `latex-kit` | Write templates, schemas and records; build, and print blank forms |
+| `latex-kit-components` | Compute tables, totals and exhibits in TypeScript; versioned clauses; typed records |
+| `latex-kit-review` | Redline against an earlier version, see what the record filled in, build another language or the signed copy |
+| `latex-kit-import` | Turn a Word, Markdown, HTML or older LaTeX document into a template |
 | `latex-kit-sign` | Get a PDF signed, or place its fields in another signing app without guessing |
+| `latex-kit-reproducible-builds` | Pin the image, prove a PDF is byte-identical, build in CI, fix a build that will not run |
 | `latex-kit-starter-kits` | Start more projects and template packages, and write your own starters |
+An eighth, `latex-kit-papers`, is for papers and plain `.tex` files: `npx skills add constructive-io/latex-kit --skill latex-kit-papers`.
 
 ## Working on the templates
 

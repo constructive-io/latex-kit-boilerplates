@@ -33,6 +33,6 @@ Say what you looked at. A check cannot see a line that runs off the page.
 
 ## Skills
 
-The skills for working with documents live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills), not here: `latex-kit`, `latex-kit-sign` and `latex-kit-starter-kits`. `project` and `workspace` install all three into what they scaffold, through the `skills` entry in their `.boilerplate.json`.
+The skills for working with documents live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills), not here. `project` and `workspace` install seven of them (all but `latex-kit-papers`) into what they scaffold, through the `skills` entry in their `.boilerplate.json`.
 
 When a starter changes what it contains or how it is started, change `latex-kit-starter-kits` over there in the same piece of work.

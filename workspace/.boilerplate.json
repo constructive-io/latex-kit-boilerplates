@@ -31,7 +31,11 @@
       "source": "constructive-io/latex-kit",
       "skills": [
         "latex-kit",
+        "latex-kit-components",
+        "latex-kit-review",
+        "latex-kit-import",
         "latex-kit-sign",
+        "latex-kit-reproducible-builds",
         "latex-kit-starter-kits"
       ]
     }

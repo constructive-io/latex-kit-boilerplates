@@ -58,7 +58,7 @@ for file in README.md AGENTS.md package.json latex-kit.config.ts latex-kit.lock 
   [ -f "$p/$file" ] || { echo "missing: $file"; exit 1; }
 done
 grep -q '"name": "harbour-documents"' "$p/package.json"
-for skill in latex-kit latex-kit-sign latex-kit-starter-kits; do
+for skill in latex-kit latex-kit-components latex-kit-review latex-kit-import latex-kit-sign latex-kit-reproducible-builds latex-kit-starter-kits; do
   [ -f "$p/.agents/skills/$skill/SKILL.md" ] || { echo "project: the $skill skill was not installed"; exit 1; }
 done
 echo "project: templates, schemas and records agree"
@@ -76,7 +76,7 @@ for file in README.md AGENTS.md package.json pnpm-workspace.yaml .github/workflo
   [ -f "$w/$file" ] || { echo "missing: $file"; exit 1; }
 done
 grep -q '"name": "@harbour/harbour-papers"' "$w/packages/templates/package.json"
-for skill in latex-kit latex-kit-sign latex-kit-starter-kits; do
+for skill in latex-kit latex-kit-components latex-kit-review latex-kit-import latex-kit-sign latex-kit-reproducible-builds latex-kit-starter-kits; do
   [ -f "$w/.agents/skills/$skill/SKILL.md" ] || { echo "workspace: the $skill skill was not installed"; exit 1; }
 done
 echo "workspace: templates, schemas, records and bundles agree"
