@@ -1,0 +1,9 @@
+
+  Documents built from templates and records.
+
+    pnpm install
+    pnpm check      templates, schemas and records agree (no TeX needed)
+    pnpm draft      every document as a draft, in out/
+    pnpm final      finished PDFs, and where each one is signed
+    README.md       what to change
+

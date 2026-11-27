@@ -1,0 +1,21 @@
+# ____moduleName____ — agent guide
+
+Documents built with [latex-kit](https://github.com/constructive-io/latex-kit): a template in `templates/`, a record in `documents/`, a PDF in `out/`. [README.md](./README.md) lists the macros and commands.
+
+## Rules
+
+- **A template is LaTeX.** Change wording and layout in `template.tex`. Only the macros in the README are replaced; everything else is kept byte for byte.
+- **Data goes in records, never in templates.** A name, date or amount typed into `template.tex` will be in every document built from it.
+- **A new field needs three things:** `\field{…}` in the template, an entry in `schema.ts`, and a value in each record.
+- **Never edit a document's `docId`,** and never reuse one. A final build mints it once.
+- **Nothing built is committed.** `out/` and `.latex-kit-sign/` are ignored; the second holds signers' details.
+- **Do not send signing links or email anyone** unless the person you work for asked for exactly that.
+
+## Before you say it is done
+
+```sh
+pnpm check      # must pass
+pnpm draft      # must build every document
+```
+
+Then open the PDF you changed and say what you looked at. `pnpm check` cannot see a line that runs off the page or a signature block split across two pages.

@@ -1,0 +1,12 @@
+{
+  "type": "generic",
+  "requiresWorkspace": false,
+  "questions": [
+    {
+      "name": "____fullName____",
+      "message": "Who keeps these documents",
+      "defaultFrom": "git.user.name",
+      "required": true
+    }
+  ]
+}

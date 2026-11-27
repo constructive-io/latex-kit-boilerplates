@@ -1,0 +1,25 @@
+{
+  "name": "____moduleName____",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Documents built from templates and records with latex-kit",
+  "author": "____fullName____",
+  "scripts": {
+    "check": "latex-kit check",
+    "draft": "latex-kit build",
+    "final": "latex-kit build --final",
+    "blank": "latex-kit build --variant blank",
+    "names": "latex-kit build --variant blank --blanks names",
+    "review": "latex-kit build --highlight --missing blank",
+    "typegen": "latex-kit typegen",
+    "guide": "latex-kit-sign guide --all out",
+    "doctor": "latex-kit doctor"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@latex-kit/sign": "^0.6.0",
+    "latex-kit": "^0.6.0"
+  }
+}

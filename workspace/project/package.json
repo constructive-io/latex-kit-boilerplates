@@ -1,0 +1,9 @@
+{
+  "name": "____repoName____-project",
+  "version": "0.0.1",
+  "private": true,
+  "description": "A latex-kit project that builds every template in this workspace from made-up records",
+  "dependencies": {
+    "@____username____/____repoName____": "workspace:*"
+  }
+}

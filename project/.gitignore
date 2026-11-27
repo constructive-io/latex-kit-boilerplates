@@ -1,0 +1,4 @@
+node_modules/
+out/
+# envelopes from latex-kit-sign hold signers' details
+.latex-kit-sign/

@@ -1,0 +1,8 @@
+
+  Document templates as a package, and a project that builds them.
+
+    pnpm install
+    pnpm check      templates, schemas, records and bundles agree
+    pnpm draft      every document as a draft, in project/out/
+    README.md       what to change
+

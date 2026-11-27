@@ -1,0 +1,17 @@
+{
+  "name": "@____username____/____moduleName____",
+  "version": "0.0.1",
+  "description": "____moduleDesc____",
+  "author": "____fullName____ <____email____>",
+  "private": true,
+  "license": "UNLICENSED",
+  "files": [
+    "templates",
+    "snippets",
+    "clauses",
+    "bundles"
+  ],
+  "peerDependencies": {
+    "latex-kit": ">=0.6.0"
+  }
+}
