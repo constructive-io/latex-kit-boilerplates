@@ -2,6 +2,12 @@
 
 Documents built with [latex-kit](https://github.com/constructive-io/latex-kit): a template in `templates/`, a record in `documents/`, a PDF in `out/`. [README.md](./README.md) lists the macros and commands.
 
+Three skills came with this folder, in `.agents/skills/`. Read the one that fits before working:
+
+- `latex-kit`: writing templates, schemas and records; building, reviewing, blank forms.
+- `latex-kit-sign`: getting a PDF signed, or placing its fields in another signing app.
+- `latex-kit-starter-kits`: starting more projects or template packages.
+
 ## Rules
 
 - **A template is LaTeX.** Change wording and layout in `template.tex`. Only the macros in the README are replaced; everything else is kept byte for byte.

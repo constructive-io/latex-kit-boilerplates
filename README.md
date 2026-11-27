@@ -50,6 +50,12 @@ pnpm final      # finished PDFs, and <document>.form.json: where each one is sig
 
 Building needs Docker. `pnpm doctor` says whether a machine is ready.
 
+Or with latex-kit itself, which reads the same starters:
+
+```sh
+npx latex-kit init my-documents --template project
+```
+
 ## Templates
 
 | Template | Makes | Start it with |
@@ -73,6 +79,16 @@ Every name, address and amount in them is made up.
 - **One template prints several ways.** A draft with a watermark, the final, an empty form to write on, the field names in brackets, and a review copy with filled-in values in red.
 - **Signing comes from the build.** `\signature` blocks mark their own lines, and `\formfield[type=…,who=…]{…}` marks any other spot. Nobody drags boxes by hand.
 - **Nothing built is committed.** PDFs land in `out/`.
+
+## Agent skills
+
+`project` and `workspace` come with three skills in `.agents/skills/`, so a coding agent opening the new folder knows how to work in it. They live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills):
+
+| Skill | Use it to |
+| --- | --- |
+| `latex-kit` | Write templates, schemas and records; build, review and print blank forms |
+| `latex-kit-sign` | Get a PDF signed, or place its fields in another signing app without guessing |
+| `latex-kit-starter-kits` | Start more projects and template packages, and write your own starters |
 
 ## Working on the templates
 

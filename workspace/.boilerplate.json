@@ -25,5 +25,15 @@
       "defaultFrom": "npm.whoami",
       "required": true
     }
+  ],
+  "skills": [
+    {
+      "source": "constructive-io/latex-kit",
+      "skills": [
+        "latex-kit",
+        "latex-kit-sign",
+        "latex-kit-starter-kits"
+      ]
+    }
   ]
 }

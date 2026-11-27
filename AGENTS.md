@@ -31,10 +31,8 @@ open /tmp/made/harbour-documents/out/agreement-sample/agreement-sample.pdf
 
 Say what you looked at. A check cannot see a line that runs off the page.
 
-## The latex-kit-documents skill
+## Skills
 
-How documents are made from one of these is a skill in this repo: `.agents/skills/latex-kit-documents/SKILL.md`. Read it before making documents for somebody.
+The skills for working with documents live in [latex-kit](https://github.com/constructive-io/latex-kit/tree/main/.agents/skills), not here: `latex-kit`, `latex-kit-sign` and `latex-kit-starter-kits`. `project` and `workspace` install all three into what they scaffold, through the `skills` entry in their `.boilerplate.json`.
 
-```sh
-npx skills add https://github.com/constructive-io/latex-kit-boilerplates --skill latex-kit-documents
-```
+When a starter changes what it contains or how it is started, change `latex-kit-starter-kits` over there in the same piece of work.
